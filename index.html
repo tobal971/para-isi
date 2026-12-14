@@ -538,6 +538,223 @@
   .sheet.is-final .letter::before{ content:"🎄"; }
   .final-deco{ text-align:center; font-size:24px; letter-spacing:6px; margin-top:14px; }
 
+  /* Extras de días (PD enmarcado, playlist, postdata, efectos Navidad y mensaje especial) */
+  .pd-box{
+    margin-top:16px;
+    padding:14px 16px;
+    border-radius:16px;
+    background:linear-gradient(135deg, #FFF0F6, #FFE0EC);
+    border:2px solid var(--fuchsia);
+    box-shadow:0 4px 14px rgba(255,77,109,.15);
+    font-size:15.5px; line-height:1.55;
+    font-weight:700;
+    color:var(--cherry);
+    text-align:center;
+  }
+  .postscript{
+    margin-top:18px; padding-top:14px;
+    border-top:2px dotted var(--pink-2);
+    font-size:15.5px; line-height:1.62; font-weight:600;
+    color:var(--ink);
+    white-space:pre-line;
+  }
+  .lyric-quote{
+    margin:10px 4px 0;
+    text-align:center;
+    font-size:15px; font-weight:700; font-style:italic;
+    color:var(--cherry);
+  }
+  .playlist{ display:grid; gap:12px; margin:14px 0 4px; }
+  .song-card{
+    background:#fff;
+    border:2px solid var(--pink-1);
+    border-radius:18px;
+    padding:13px 14px;
+    box-shadow:var(--shadow-sm);
+  }
+  .song-card-head{ display:flex; align-items:flex-start; gap:10px; margin-bottom:10px; }
+  .song-num{
+    flex:0 0 auto;
+    width:28px; height:28px; border-radius:50%;
+    background:linear-gradient(135deg, var(--fuchsia), var(--cherry));
+    color:#fff; font-weight:700; font-size:14px;
+    display:flex; align-items:center; justify-content:center;
+    box-shadow:0 3px 8px rgba(255,77,109,.25);
+  }
+  .song-desc{ margin:0; font-size:15px; line-height:1.5; font-weight:600; color:var(--ink); }
+  .song-mini-btn{
+    display:flex; align-items:center; justify-content:center; gap:8px;
+    width:100%; min-height:46px;
+    padding:9px 16px;
+    border-radius:999px;
+    background:linear-gradient(135deg, var(--pink-2), var(--fuchsia));
+    color:#fff; text-decoration:none;
+    font-size:15.5px; font-weight:700;
+    box-shadow:0 5px 14px rgba(255,117,143,.32);
+    transition:transform .15s ease;
+  }
+  .song-mini-btn:active{ transform:scale(.97); }
+  .song-mini-btn svg{ width:19px; height:19px; flex:0 0 auto; }
+
+  /* Efectos especiales Día 24 */
+  .wishes-card{
+    margin:20px 0;
+    padding:18px 16px;
+    border-radius:20px;
+    background:linear-gradient(145deg, #FFF5F9 0%, #FFE6F0 55%, #FFF8EE 100%);
+    border:2px solid rgba(255,77,109,.35);
+    box-shadow:0 8px 22px rgba(255,77,109,.16), inset 0 0 0 2px rgba(255,255,255,.75);
+    text-align:center;
+  }
+  .wishes-title{
+    margin:0 0 14px;
+    font-size:18px; line-height:1.35; font-weight:700;
+    background:linear-gradient(90deg, #FF4D6D, #D97706, #FF758F, #FF4D6D);
+    background-size:240% auto;
+    -webkit-background-clip:text;
+    background-clip:text;
+    -webkit-text-fill-color:transparent;
+    color:var(--cherry);
+    animation:shimmerText 4s linear infinite;
+  }
+  .wishes-list{ list-style:none; margin:0; padding:0; display:grid; gap:10px; }
+  .wishes-list li{
+    position:relative;
+    background:rgba(255,255,255,.9);
+    border:1.5px solid var(--pink-2);
+    border-radius:14px;
+    padding:11px 14px;
+    font-size:15.5px; line-height:1.5; font-weight:700;
+    color:var(--cherry);
+    box-shadow:0 3px 10px rgba(255,77,109,.1);
+  }
+  .wishes-list li::before{ content:"✨ "; }
+  .wishes-list li::after{ content:" ✨"; }
+
+  .teamo-showcase{
+    margin:20px 0 4px;
+    padding:16px 14px 18px;
+    border-radius:20px;
+    background:radial-gradient(circle at 50% 60%, rgba(255,214,232,.75), rgba(255,253,249,.4));
+    text-align:center;
+  }
+  .teamo-thanks{
+    margin:0 0 6px;
+    font-size:17px; font-weight:700;
+    color:var(--ink);
+  }
+  .teamo-magic{
+    display:inline-block;
+    margin:4px 0 0;
+    font-size:clamp(34px, 10vw, 44px);
+    font-weight:700;
+    line-height:1.15;
+    letter-spacing:1px;
+    background:linear-gradient(90deg, #FF4D6D 0%, #FF8FA3 35%, #E05780 65%, #FF4D6D 100%);
+    background-size:220% auto;
+    -webkit-background-clip:text;
+    background-clip:text;
+    -webkit-text-fill-color:transparent;
+    color:var(--cherry);
+    filter:drop-shadow(0 4px 12px rgba(255,77,109,.32));
+    animation:shimmerText 3.2s linear infinite, heartBeat 2.2s ease-in-out infinite;
+  }
+
+  .hidden-msg-wrap{ margin:22px 0 8px; text-align:center; }
+  .hidden-msg-btn{
+    display:inline-flex; align-items:center; justify-content:center; gap:8px;
+    width:100%; min-height:56px;
+    padding:12px 20px;
+    border-radius:999px;
+    background:linear-gradient(135deg, #FF4D6D, #C93B63);
+    color:#fff;
+    font-size:17.5px; font-weight:700;
+    letter-spacing:.3px;
+    border:2.5px solid #fff;
+    box-shadow:0 10px 24px rgba(201,59,99,.38), 0 0 0 4px rgba(255,117,143,.28);
+    animation:pulseSoft 2s ease-in-out infinite;
+    transition:transform .15s ease;
+  }
+  .hidden-msg-btn:active{ transform:scale(.96); }
+
+  /* Tema nostálgico / tenue para el Mensaje especial (misma gama rosa pastel, más suave y cálida) */
+  .overlay.is-nostalgic-bg{
+    background:rgba(130, 88, 104, .5);
+    transition:background .45s ease, opacity .22s ease;
+  }
+  .sheet.is-nostalgic{
+    background:linear-gradient(180deg, #F6EEF2 0%, #FBF7F8 38%, #F5ECF0 100%);
+    border-color:#FFF9FB;
+    box-shadow:0 18px 50px rgba(122, 74, 92, .32), 0 0 0 6px rgba(214, 178, 192, .45);
+    transition:background .4s ease, box-shadow .4s ease;
+  }
+  .sheet.is-nostalgic .corner-bow.tl{ color:#C07A91; }
+  .sheet.is-nostalgic .corner-bow.tr{ color:#CF94A8; }
+  .sheet.is-nostalgic .sheet-foot{
+    background:#F6EEF2;
+    box-shadow:0 -10px 14px -10px rgba(176, 134, 150, .45);
+  }
+  .sheet.is-nostalgic .close-btn{
+    background:linear-gradient(135deg, #C9879D, #A86078);
+    box-shadow:0 8px 18px rgba(152, 84, 108, .3), inset 0 -3px 0 rgba(0,0,0,.08);
+  }
+  .sheet.is-nostalgic .day-badge{
+    background:linear-gradient(135deg, #EFE0E7, #E3C8D4);
+    color:#9A526B;
+  }
+  .sheet.is-nostalgic .day-badge svg{ color:#9A526B; }
+  .sheet.is-nostalgic .type-pill{
+    background:#F7EFF3;
+    border-color:#D7B6C4;
+    color:#855B6A;
+  }
+  .sheet.is-nostalgic .day-title{ color:#9A526B; }
+  .nostalgic-letter{
+    background:rgba(255, 252, 253, .94);
+    border:2px dashed #D7B4C3;
+    box-shadow:0 6px 20px rgba(138, 90, 108, .12);
+    animation:fadeSlow .55s ease;
+  }
+  .nostalgic-letter::before{ content:"🕯️"; background:#F8F1F4; }
+  .suspense-lead{
+    margin:4px 0 18px;
+    padding-bottom:12px;
+    border-bottom:1.5px dashed #DFC3CF;
+    font-size:18px; line-height:1.4;
+    font-weight:700;
+    letter-spacing:.4px;
+    color:#843E57;
+    text-align:center;
+  }
+  .nostalgic-letter .day-text{
+    color:#5A3B47;
+    line-height:1.72;
+    font-size:16px;
+  }
+  .nostalgic-letter .day-text + .day-text{ margin-top:16px; }
+  .xmas-kitty-wrap{
+    margin:22px auto 6px;
+    text-align:center;
+  }
+  .xmas-kitty-svg{
+    width:154px; height:158px;
+    margin:0 auto;
+    filter:drop-shadow(0 8px 16px rgba(168, 96, 120, .22));
+    animation:floaty 4s ease-in-out infinite;
+  }
+  .back-xmas-btn{
+    display:block; width:100%; min-height:46px;
+    margin:12px 0 4px;
+    padding:10px 16px;
+    border-radius:999px;
+    background:#FFFDFD;
+    border:2px solid #D9B8C6;
+    color:#9A526B;
+    font-size:15px; font-weight:700;
+    box-shadow:0 3px 10px rgba(138,90,108,.1);
+  }
+  .back-xmas-btn:active{ transform:scale(.97); }
+
   /* Lightbox */
   .lightbox{
     position:fixed; top:0; left:0; right:0; bottom:0;
@@ -591,6 +808,25 @@
     0%{ transform:translate3d(0,-30px,0) rotate(0); }
     100%{ transform:translate3d(var(--drift, 20px), 110vh, 0) rotate(300deg); }
   }
+  @keyframes shimmerText{
+    0%{ background-position:0% 50%; }
+    100%{ background-position:220% 50%; }
+  }
+  @keyframes heartBeat{
+    0%,100%{ transform:scale(1); }
+    18%{ transform:scale(1.07); }
+    34%{ transform:scale(1); }
+    52%{ transform:scale(1.05); }
+    70%{ transform:scale(1); }
+  }
+  @keyframes pulseSoft{
+    0%,100%{ transform:scale(1); box-shadow:0 10px 24px rgba(201,59,99,.38), 0 0 0 0 rgba(255,77,109,.42); }
+    50%{ transform:scale(1.02); box-shadow:0 12px 28px rgba(201,59,99,.46), 0 0 0 8px rgba(255,77,109,0); }
+  }
+  @keyframes fadeSlow{
+    from{ opacity:0; transform:translateY(8px); }
+    to{ opacity:1; transform:translateY(0); }
+  }
   @media (prefers-reduced-motion:reduce){
     *,*::before,*::after{ animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; }
   }
@@ -631,6 +867,54 @@
       <ellipse cx="13" cy="0" rx="14" ry="11" fill="#FF4D6D"/>
       <ellipse cx="0" cy="0" rx="6.5" ry="7.5" fill="#FF4D6D"/>
     </g>
+  </symbol>
+  <symbol id="xmas-kitty" viewBox="0 0 180 185">
+    <circle cx="90" cy="102" r="74" fill="#EAD5DE" fill-opacity=".42"/>
+    <g fill="#D7A7B9">
+      <path d="M26 52l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/>
+      <path d="M154 62l1.8 4.2 4.2 1.8-4.2 1.8-1.8 4.2-1.8-4.2-4.2-1.8 4.2-1.8z"/>
+      <circle cx="30" cy="134" r="2.6"/>
+      <circle cx="150" cy="132" r="2.6"/>
+    </g>
+    <!-- Abriguito navideño -->
+    <g stroke="#4a3540" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M58 118Q49 152 53 164Q90 172 127 164Q131 152 122 118Z" fill="#DF5470"/>
+      <path d="M50 161Q90 170 130 161Q132 169 125 171Q90 178 55 171Q48 169 50 161Z" fill="#fff"/>
+    </g>
+    <!-- Cabeza y orejitas -->
+    <g stroke="#4a3540" stroke-width="3.1" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M52 75L47 40Q48 35 53 37L80 55" fill="#fff"/>
+      <path d="M128 75L133 40Q132 35 127 37L100 55" fill="#fff"/>
+      <ellipse cx="90" cy="88" rx="46" ry="36" fill="#fff"/>
+      <!-- Gorrito navideño -->
+      <path d="M57 54C63 22 97 12 125 27C137 33 144 43 146 50C136 51 127 48 120 54Z" fill="#DF5470"/>
+      <path d="M54 56Q90 47 125 56Q128 63 121 65Q90 57 58 65Q51 63 54 56Z" fill="#fff"/>
+      <circle cx="147" cy="51" r="9" fill="#fff"/>
+      <!-- Bigotes -->
+      <line x1="35" y1="82" x2="53" y2="86"/>
+      <line x1="34" y1="93" x2="52" y2="93"/>
+      <line x1="36" y1="104" x2="53" y2="100"/>
+      <line x1="145" y1="82" x2="127" y2="86"/>
+      <line x1="146" y1="93" x2="128" y2="93"/>
+      <line x1="144" y1="104" x2="127" y2="100"/>
+    </g>
+    <!-- Carita -->
+    <ellipse cx="71" cy="90" rx="4.2" ry="5.8" fill="#4a3540"/>
+    <ellipse cx="109" cy="90" rx="4.2" ry="5.8" fill="#4a3540"/>
+    <ellipse cx="61" cy="104" rx="6.5" ry="3.6" fill="#FFB3D1" fill-opacity=".8"/>
+    <ellipse cx="119" cy="104" rx="6.5" ry="3.6" fill="#FFB3D1" fill-opacity=".8"/>
+    <ellipse cx="90" cy="99" rx="5.4" ry="3.8" fill="#FFC93C" stroke="#4a3540" stroke-width="2"/>
+    <!-- Moñito clásico -->
+    <g transform="translate(116 53) rotate(14)" stroke="#4a3540" stroke-width="2.5">
+      <ellipse cx="-11" cy="0" rx="12" ry="9.5" fill="#FF4D6D"/>
+      <ellipse cx="11" cy="0" rx="12" ry="9.5" fill="#FF4D6D"/>
+      <ellipse cx="0" cy="0" rx="5.5" ry="6.5" fill="#FF4D6D"/>
+    </g>
+    <!-- Corazón en sus manitos -->
+    <path d="M90 165C84 160 63 146 63 132C63 122 71 116 79 116C85 116 88 119 90 124C92 119 95 116 101 116C109 116 117 122 117 132C117 146 96 160 90 165Z" fill="#FF5C7A" stroke="#4a3540" stroke-width="2.9" stroke-linejoin="round"/>
+    <path d="M71 129C71 124 75 122 79 122" stroke="#fff" stroke-opacity=".7" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+    <ellipse cx="63" cy="140" rx="9.5" ry="7.2" transform="rotate(18 63 140)" fill="#fff" stroke="#4a3540" stroke-width="2.9"/>
+    <ellipse cx="117" cy="140" rx="9.5" ry="7.2" transform="rotate(-18 117 140)" fill="#fff" stroke="#4a3540" stroke-width="2.9"/>
   </symbol>
 </svg>
 
@@ -752,43 +1036,91 @@
       content:"Una salida a la playita, ver el atardecer o simplemente estar juntos <3" },
 
     { day:14, title:"Te amo", type:"carta",
-      content:"Se que hoy probablemente estemos juntos o nos veamos y que sepas que cada salida junto a ti me siguente emocionando y trayendo una paz increible. Amo el hecho de poder hacer tantas cosas junto a ti, y me trae prosperidad saber que aun nos quedan miles de planes juntos amor de mi vida. Recuerda que cada dia junto a ti es tan especial como ninguno otro." },
+      content:"Se que hoy probablemente estemos juntos o nos veamos y que sepas que cada salida junto a ti me siguente emocionando y trayendo una paz increible. Amo el hecho de poder hacer tantas cosas junto a ti, y me trae prosperidad saber que aun nos quedan miles de planes juntos al amor de mi vida. Recuerda que para mi cada dia junto a ti es tan especial como ninguno otro y eso jamas cambiara. Quiero que hagamos miles de cosas juntos porque estar contigo, reirme contigo, sentirme como me siento contigo se que no lo sentire con nadie mas y me esforzare por hacerte sentir lo mismo que siento yo al verte, mi meta numero uno es hacerte la mujer mas feliz del universo y que sepas que me encanta hacer cualquier cosa contigo, absolutamente cualquier cosa contigo, cada salida me sigue divirtiendo mas que la anterior, y aun tengo miles de salidas en mi mente a tu lado. Gracias por darme tu tiempo y  gracias por ser paciente y entender con mis tiempos con la pega:c, en un tiempo mas todo se nos dara como queremos y absolutamente todo es un proceso que no cualquier mujer aguanta y  eso realmente lo valoro mi vida, todo se nos ira ordenando tal cual como queremos, Afortunado de tenerte a ti como la \"mujer del proceso\", un dia cuando se me de todo devolvere cada cosa que has hecho por mi <3.",
+      boldBox:"PD <3 : No quiero ilusionarte, pero te dire que de aqui en adelante se pone bonito el calendario :* (Muchas cartitas y mensajes bonitos, asi que espero que te guste)" },
 
-    { day:15, title:"Lugar mental e imaginario...", type:"carta",
-      content:"Nosotros recien casados luego de la FIESTA MASIVA del casamiento ultra felices, llegando a nuestra casa de dos pisos con piscina dejando mi bmw 420i estacionado adelante de mi bmw x6 y atras tu range rover rosadita. Yendonos a la cama mas boraxos k la mierda para seguir tomando, fumarnos un pito, hacer el amor toda la noxe y dormir y al dia siguente haciendote una sopita JEJE (decretando)" },
+    { day:15, title:"Lugar mental, imaginario y futuro <3", type:"carta",
+      content:"Nosotros recien casados luego de la FIESTA MASIVA del casamiento ultra felices, llegando a nuestra casa de dos pisos con piscina dejando mi bmw 420i estacionado adelante de mi bmw x6 y atras tu range rover rosadita. Yendonos a la cama mas boraxos k la mierda para seguir tomando, fumarnos un pitito, hacer el amor toda la noxe y dormir y al dia siguente haciendote una sopita JEJE (decretando) Todo esto se nos dara y mas mi vida te hare la mujer mas feliz del mundo y besare cada cicatriz que he provocado en tu corazon, el tiempo me dara la razon y te enseñare porque soy el hombre que mas te amara y ha amado en el mundo. YA QUIERO QUE LLEGUE EL DIA DE NUESTRA BODA AJKSDANKJSDFNAJKSD, QUE SUEÑO CASARME CONTIGO ENSERIO YA QUIERO VERTE SONRIENDO CONMIGO EN EL ALTAR DARNOS UN BESO Y QUE TODOS SEPAN NUESTRO AMOR." },
 
     { day:16, title:"Recuerdito", type:"foto",
-      content:"Esta fotito que saque cuando nos juntamos a hablar en julio, luego de que los dos estuvieramos con personas y aun si terminamos de elegirnos, realmente fue bonito y aun se lo que senti cuando me iba a juntar contigo, el nervio y las miles de cosas que tenia que decirte, y porfin que supimos realmente saberlo llevar es tan aliviante, aunque aun ambos estamos trabajdno el uno para el otro.",
+      content:"Esta fotito que saque cuando nos juntamos a hablar en julio, luego de que los dos estuvieramos con personas y aun si terminamos de elegirnos, realmente fue bonito y aun se lo que senti cuando me iba a juntar contigo, el nervio y las miles de cosas que tenia que decirte, y porfin que supimos realmente saberlo llevar es tan aliviante, aunque aun ambos estamos trabajdno el uno para el otro se que con el tiempo nos sabremos entender, cada pelea contigo me ha enseñado algo, a como tratarte, a como seguir valorandote y respetandote,,, Se que cometi errores y asumo completamente cada cosa y error que cometi, aunque no lo creas me sigue doliendo y lo sigo recordadndo, se que jamas podre comprender tu dolor, y por eso mismo te intento hacer feliz como puedo :c, pero de verdad quiero que esto nos sirva a ambos para sanar, ambos debemos cosas que ordenar y ser mejores personas para estar juntos. Juntos lo lograremos amor de mivida....",
       photos:["assets/Dia_del_cafe.jpg"] },
 
     { day:17, title:"Abrelo si tuviste un dia pesado", type:"carta",
-      content:"Quiero que sepas que aunque no te lo diga siempre, siempre estare aqui para ti, para escuchar todo y cada uno de tus problemas y poder ayudarte de la manera que pueda siempre y cuando a ti te sirva, si fuera por mi te daria mi corazon en la mano para que vieras lo capaz de que soy con tal de verte con una sonrisa miamor. Tu eres fuerte y estoy muy admirado por ver todo lo que has progresado y todo lo que seguiras progresando. Te amo mi vida, eres y siempre seras una luz, una guerrera y has podido con demasiadas cosas que la gente comun no podria. Por eso te veo como alguien tan especial e increible. Realmente te admiro y confio mucho en que podras lograr todo lo que te propongas y depare esta vida, y espero de corazon poder ayudarte y ser tu mano derecha, tu guardian, tu angel guardian siempre que pueda." },
+      content:"Quiero que sepas que aunque no te lo diga siempre, siempre estare aqui para ti, para escuchar todo y cada uno de tus problemas y poder ayudarte de la manera que pueda siempre y cuando a ti te sirva, si fuera por mi te daria mi corazon en la mano para que vieras lo capaz de que soy con tal de verte con una sonrisa miamor. Tu eres fuerte y estoy muy admirado por ver todo lo que has progresado y todo lo que seguiras progresando. Te amo mi vida, eres y siempre seras una luz, una guerrera y has podido con demasiadas cosas que la gente comun no podria. Por eso te veo como alguien tan especial e increible. Realmente te admiro y confio mucho en que podras lograr todo lo que te propongas y depare esta vida, y espero de corazon poder ayudarte y ser tu mano derecha, tu guardian, tu angel guardian siempre que pueda. Nunca dudes de lo mucho que vales ni de todo lo que mereces alcanzar, pase lo que pase, me llena de orgullo ser tu novio y verte crecer, saber que tienes la fuerza para salir adelante en cada etapa de tu vida que has superado. Yo me mantendre dandote el apoyo que mereces, ser tu guia y aconsejarte como puedo.\n\nY aunque por cosas del pasado, hayas pensado o sentido que no estuve ahi para ti, quiero que sepas que yo siempre lo intente, intente entenderte, y aunque aveces y la mayoria de veces no pude... No por falta de amor la verdad, pero si falta de madurez, quiero que tengas la certeza amor de que siemppre estare para ti. Cada vez que te sientas sola, que no puedas con mas piensa en mi, hablame, buscame, llamame y yo te hare sentir mejor. Siempre estare ahi para ti <3..." },
 
     { day:18, title:"RECUERDITO", type:"foto",
-      content:"Aun recuerdo ese dia que tomamos pal 18 y estabamos RE MAL EL DIA SGTE, pero la pasamos tan bien amor el ultimo 18 que por cierto ya fue hace 3 meses wtf... Como pasa el tiempo estando contigo amor, espero que vivamos muchos y miles de 18 mas a tu lado porq tomar contigo un 18 y bailar, QUE EL PROX 18 DEBERIAMOS IR A VER UNA BANDA O UNA CUMBIA ROMANTICA JUNTOS Y TOMAR Y TOMAR Y TOMAR QUE ENTRETE, la pasaremos re bien yo se que si, y se que es porq estar contigo",
+      content:"Aun recuerdo ese dia que tomamos pal 18 y estabamos RE MAL EL DIA SGTE, pero la pasamos tan bien amor el ultimo 18 que por cierto ya fue hace 3 meses wtf... Como pasa el tiempo estando contigo amor, espero que vivamos muchos y miles de 18 mas a tu lado porq tomar contigo un 18 y bailar, QUE EL PROX 18 DEBERIAMOS IR A VER UNA BANDA O UNA CUMBIA ROMANTICA JUNTOS Y TOMAR Y TOMAR Y TOMAR QUE ENTRETE, la pasaremos re bien yo se que si, y se que es porq estando contigo ya lo tengo todo, entretencion risas y experiencias jeje.",
       photos:["assets/18post1.jpg","assets/18post2.jpg","assets/18post3.jpg"] },
 
     { day:19, title:"Un valesito", type:"vale",
-      content:"Vale por un comodin, elige lo que tu quieras miamor jeje. Canjealo cuando tu quieras y x lo que quieras. Solo dime :**" },
+      content:"Vale por un comodin, elige lo que tu quieras miamor jeje. Canjealo cuando tu quieras y x lo que quieras. Solo dime :**",
+      songsIntro:"Encontre muy fome solo un vale asi que te dedicare canciones de distintos generos por si alguna no te gusta :*, escucha todas porq todas me recuerdan a ti <3, bueno, obvio no estas obligada y la mayoria ya las conoces pero igual piensa que cuando escucho algo asi me recuerda a ti KJFDNAJKFNJKAS, te amo hola",
+      songs:[
+        { text:"una salsita, que me esta gustando la sala porq son full romantikas :", link:"https://open.spotify.com/intl-es/track/5bjV5Hmb5fsm70zxFOVPNT" },
+        { text:"Lo nuestro es para siempre asi lo quiso el destino ;p :", link:"https://open.spotify.com/intl-es/track/3T2dGGsL9eEZofkoih3YpP" },
+        { text:"LLEGUE BORAXOO DE AMOORR COMO TODAS LAS NOCHESSSS, Q ESTOY ATULADO ME SIENTO ASI ESTOY BORAXO DE AMOR POR TI ISIDORAAAAA", link:"https://open.spotify.com/intl-es/track/2WmVL226xfqMfZrAlcf84B" },
+        { text:"Una en ingles que espero no conozcas, no te puedo dar los subtitulos pero buscala, cada parrafo, cada letra es pensar en ti:", link:"https://open.spotify.com/intl-es/track/5y2ijHECwFYWqcAHKTZgzD" },
+        { text:"Nosotros bonnie and clyde, si te joden nos jodemos los dos 😘", link:"https://open.spotify.com/intl-es/track/4ZKCDb1iVfggIvB9otWsLw" },
+        { text:"Desde q escuche gondwana x ti (jeje) esta cancion es muy bonita y te la dedico amor", link:"https://open.spotify.com/intl-es/track/6YjkpZPWoDnY2Xbvf9lSWn" },
+        { text:"Otra mas porq esta bn god gondwana (te amo)", link:"https://open.spotify.com/intl-es/track/4NmKZBGuNIvNcuaPfu9SU9" }
+      ] },
 
-    { day:20, title:"Top 3 momentos que amo", type:"carta",
+    { day:20, title:"Top momentos que amo", type:"carta",
       content:[
         "Cuando nos hacemos cosquillas y no paramos de reirnos en ningun momento, cuando nos alorosamos, nos molestamos y no nos dejamos en paz... Lo mejor de todo es que lo hacemos hace 2 años JANSFDJKNAFKJA",
         "La paz que me da estar contigo en una cama viendo algo, abrazandote, dandote besitos y asi es BRUTAL, flipo con la paz que puedes darme",
-        "Nuestra conexion: es algo tan especial porque siempre he sentido que tenemos algo distinto al resto de parejas, la conexion nunca se ha ido y siempre esta ahi a pesar de todo lo que hemos vivido siempre hemos sido muy parecidos en algunas cosas y realmente me encanta nuestra conexion, es tan genuina."
-      ] },
+        "Nuestra conexion: es algo tan especial porque siempre he sentido que tenemos algo distinto al resto de parejas, la conexion nunca se ha ido y siempre esta ahi a pesar de todo lo que hemos vivido siempre hemos sido muy parecidos en algunas cosas y realmente me encanta nuestra conexion, es tan genuina.",
+        "Llevarte a comer algo riko, completos, sushi y ver como disfrutas la comida KJFDANKFSDKJ, top momentos fav es ir a comer contigo. Hoy son completos, mañana en un restaurante 5star(dea).",
+        "Ver tu carita de contenta y esa sonrisita cuando te llevo flores, de verdad que si las flores fueran gratis (aunke ya no seria tan especial), todas las semanas te llevaria flores para ver esa cara :(",
+        "Esas conversaciones que hemos tenido en la noche, cuando nos quedamos hablando de nuestros problemas (me encantaria que fuera mas), nuestro futuro, risas, volarnos, aunque ultimamente siento que no lo hemos hecho porq estamos mas grandes, por falta de tiempo, o cansancio realmente me gustan esas conversaciones. Hay cosas que me gustaria que perduren... Teamo",
+        "La INCREIBLE forma que nos entendemos con una mirada o una talla de nosotros que nadie entiende, es como algo que se que jamas pasara, literalmente es una conexion re wtf la que tengo contigo amor ajknsjkanjksfdnjak te amo, nosotros y nuestro mundo...",
+        "Las veces que nos quedamos abrazados despues de un dia largo de estres y nos quedamos RAJA, el cansancio y el hecho de despertar contigo literalmente me da fuerzas jeje.",
+        "Esos momentos en los que no te das cuenta pero te estoy mirando y me doy cuenta que eres hermosa, daria lo que fuera por seguir teniendote toda la vida y el hecho de darme cuenta de la mujer que tengo a mi lado es como fuck que maldita sea mas maldita la mujer q tengo a mi lado, es en plan quiero que seas mi esposa no puedo esperar MAS, realmente eres la mujer mas hermosa del mundo entero amor jeje <3",
+        "Seguir riendonos como si nos conocieramos de toda la vida, las risas luego de una (lamentable) pelea, cada salida contigo es darme cuenta que me quiero quedar contigo, que me siento comodo y que jamas podre agradecerte lo que has hecho por mi, lo que siento por ti me encantaria poder transimitirtelo de la mejor manera."
+      ],
+      ps:"pd: Me encanta lo autentica, espontenea y hermosa que eres, se que estas palabras me cuestan decirlas, o aveces no encuentro las mejores palabras para decirtelas  por mensaje, persona o cualquier dia, pero amo tu forma de ser y tu personalidad, jamas pienses lo contrario yo realmente te amo, pero te amo de amarte, amar tu corazon, tu personalidad y estar contigo. Espero poder entregarte lo que tu me haces sentir cada dia..." },
 
     { day:21, title:"Cita?", type:"vale",
-      content:"Una salida al cine...? :)" },
+      content:"Una salida al cine...? :)",
+      extraText:"Hola.Hermosa, hoy es mi dia libre. Ehh quieres ir al cinesito?, No se a q hora estaras leyendo esto pero espero k tengas un bonito dia, si no me aceptas mi salida al cine ok chao.\nok broma, se ke terminaremos haciendo cualquier otra cosa, quizas el cine anda muy fome y nos terminaremos haciendo cualkier otra cosita. Pero ojala estar contigo bebe :P, te dejo una cancion especial par hoy :*,",
+      link:"https://open.spotify.com/intl-es/track/0Bpaz6bOgAqIFD1tLaHA94",
+      lyricQuote:"tu has sabido entenderrrr loke nadie entieendeeee" },
 
     { day:22, title:"Por qué vale la pena esperarnos o coincidir", type:"carta",
-      content:"Vale la pena porque cada cosa que hemos aprendido hasta llegar aqui ha valido la pena, ambos sabemos muchas cosas del otro y si estamos aqui es porque hemos decidido amarnos y valorarnos dia tras dia aunque se haya puesto dificil las cosas una y mil veces estamos aqui, aunque no siempre ha sido facil porque hemos estado cansados, tristes o sin ganas de nada pero ha valido la pena cada esfuerzo en coincidir, porque cuando logramos juntarnos nos vuelte la confianza, las risas salen como si nada y me doy cuenta que estar contigo compensa cualquier maldita espera. Te amo y espero continuar este camino junto a ti" },
+      content:"Vale la pena porque cada cosa que hemos aprendido hasta llegar aqui ha valido la pena, ambos sabemos muchas cosas del otro y si estamos aqui es porque hemos decidido amarnos y valorarnos dia tras dia aunque se haya puesto dificil las cosas una y mil veces estamos aqui, aunque no siempre ha sido facil porque hemos estado cansados, tristes o sin ganas de nada pero ha valido la pena cada esfuerzo en coincidir, porque cuando logramos juntarnos nos vuelte la confianza, las risas salen como si nada y me doy cuenta que estar contigo compensa cualquier maldita espera. Te amo y espero continuar este camino junto a ti, seguir aprendiendo a querernos mejor ha sido lo que mas le he puesto esfuerzo y enfasis, en los dias buenos y en los dias pesado se que estaremos el uno para el otro. Y se que pensaras que hay dias que son mas dificiles, que no aguantaras. Pero creeme que todo esto es un proceso y te ruego que no te rindas, entiendo cada cosa por la que te quisieras ir pero se que en el fondo sabes que esto vale la pena. Quiero que ambos seamos ese lugar seguro donde podamos descansar, se nosotros mismos sin miedo y cuando estemos en un punto donde ya hayamos superado gran parte de nuestros desafios, mirar atras sabiendo todo lo que pasamos nos hizo mas fuertes y nos enseño a cuidarnos de verdad. Gracias por quedarte, gracias por no rendirte teniendo miles de razones. Creeme que amarte es lo mas facil que se me ha hecho, y que sepas que mas alla de todo, quiero ser siempre esa persona que se quedara a entenderte de verdad, a tenerte paciencia y a seguir mejorandoa cada dia por ti y nuestro. Pondre el pecho siempre por ti y lo nuestro <3." },
 
     { day:23, title:"Ya casi Navidad...", type:"vale",
-      content:"Vale por un antojito navideño o algo rico para comer y pensar en la navidad, que pasaremos otra navidad juntitos (eso espero :C), abrazados y quiero preguntarte que es lo que mas te ha gustado de estos dias?. Lo mejor que me ha pasado en este año es tenerte amor <3" },
+      content:"Vale por un antojito navideño o algo rico para comer y pensar en la navidad.",
+      extraText:"Espero que pasaremos otra navidad juntitos (eso espero :C), abrazados y quiero preguntarte que es lo que mas te ha gustado de estos dias?. Lo mejor que me ha pasado en este año es estar contigo y amarte cada dia mas. Gracais por compartir otra navidad y otro año junto a mi, espero de corazon si mañana tu y yo estamos juntos disfrutarnos y darnos nuestros regalos. SI no tranquila, las cosas puede que se pongan dificiles ese dia y lo entendere  <3\n\npd: te dedico una cansioncita para mñn jeje:",
+      link:"https://open.spotify.com/intl-es/track/5bQLsyTrUaMQRfr6whwGe5" },
 
     { day:24, title:"Feliz Navidad, mi amor", type:"final",
-      content:"Hoy llegamos al final de este calendario y espero que te haya gustado mi vida, si algo me queda claro después de estos 24 días es cuánto te amo y cuánto me gusta construir esta historia contigo. Gracias por quedarte, por lo vivido, por lo que hemos superado y por cada momento que hace que todo valga la pena. Te deseo una Navidad hermosa, llena de paz y cosas buenas para ti, y que este sea solo el comienzo de miles de días más juntos. Te amo con todo mi corazon y con una locura extrema, juntos o no sera un dia especial. Te amo y te amo y te amo y jamas me cansare de decirtelo :*" }
+      part1:"Hoy llegamos al final de este calendario y espero que te haya gustado mi vida, si algo me queda claro después de estos 24 días es cuánto te amo y cuánto me gusta construir esta historia contigo. Gracias por quedarte, por lo vivido, por lo que hemos superado y por cada momento que hace que todo valga la pena. Te deseo una Navidad hermosa, llena de paz y cosas buenas para ti, y que este sea solo el comienzo de miles de días más juntos. Te amo con todo mi corazon y con una locura extrema, juntos o no sera un dia especial. Te amo y te amo y te amo y jamas me cansare de decirtelo :*, Gracias a Dios por ser tu la persona que pasare la navidad, gracias por ser tu, por tu luz unica que emanas, tu energia, y por hacerme sentir en casa cada vez que estamos juntos y por enseñarme la verdadera razon de amar, de querer de verdad, pase lo que pase siempre vas a tener un lugar gigante en mi corazon el resto de nuestras vidas. Espero de corzon que podamos pasar navidad juntos, y esta navidad realmente sera mas especial que la anterior, nos regalonariemos mucho y jams me cansare de pasar una navidad contigo, quiero que cada navidad desde hoy sea especial. Amemosnos  hasta que Dios diga.",
+      wishesTitle:"Solo pedire 3 regalos esta navidad:",
+      wishes:[
+        "Que las peleas no nos hayan ganado",
+        "Que tus deseos y metas se cumplan y que yo puedo estar ahi contigo para celebrarlos",
+        "Y que te quedes conmigo para siempre"
+      ],
+      part2:"Que sepas que cada uno de estos 24 regalos fueron escritos por mi y jamas me esforce tanto en hacer algo como esto, Cada mensaje, cada vale, cada cancion fue con un pedazito de mi corazon, un pedazito de lo que siento por ti, porque aveces es mas facil decirte las cosas por mensaje, espero seguir regaloneandote, y recordar el resto de mis dias porque te elegi, porque nuestra relacion es tan unica y tan genuina, despues de dos años juntos el amor y el cariño sigue intacto. Aun hay cosas que reparar pero tambien es una parte de mis deseos, ver tu tranquilidad. Nunca me voy a cansar de esas cosquillas en la tarde cagaods de la risa, de esa paz cuando hemos estado acostado viendo algo, ni de ver como te brillan los ojos y esa sonrisa al darte detalles, en cada una de esas cosas y de las cosas que he hecho por ti hice este regalito tan bonito. Gracias por ser tan unica, por ser tu Isidora, por no ser nadie mas que tu, por tu personalidad tan unica que se que no encontrare en ningun lado, TE QUIero seguir enamorando el resto de mis dias. Sere tu apoyo en tus dias malos, y estare ahi en tus dias buenos, aunque hay cosas que tuve que cambiar, y que debo seguir esforzandome para poder cumplir con eso que sepas que como me esfuerzo contigo se que no lo hare con nadie, con nadie amare con tanto esfuerzo como a ti. Siempre estare orgulloso de ti, siempre te admirare y agradecere cada cosas, cada paciecnia que has tenido por esto y por compartir cada segundo a mi lado.",
+      thanksLine:"Gracias por todo isidora",
+      teAmoLine:"Te amo",
+      songNote:"te dejo una cancion que esta en ingles, perohazle caso a la letra, es un villancico para q escuches jeje;:",
+      link:"https://www.youtube.com/watch?v=eTKeQhYVvbQ",
+      hiddenBtnLabel:"mensaje oculto!!!! (leer)",
+      specialTitle:"Mensaje especial",
+      specialLead:"Para ti, esta noche de navidad :",
+      specialParagraphs:[
+        "Si abriste este mensaje especial, tomate tu tiempo para leerlo tranquila. Primero que sepas que este mensaje lo hice unos dias antes de navidad, no te dire que dia, nisiquiera se si realmente has leido los demas dias desde que terminamos, pero no he editado nada, lo deje ahi por nuestro cariño, bueno,  pude hacerme un tiempo para hacer esta seccion para escribirte esto. No te escribo esto para pelear, ni para pedirte nada, ni para rogarte, ni mucho menos mancharte esta noche que estaras con tus seres queridos, o si estas sola que estes tranquila pasando esta noche. Tampoco se si lo leeres ese mismo dia jasnjdnafjs. Pero simplemente he pensado estos dias que hay cosas que no pude decirte cuando terminamos, en esa llamada, si me conoces lo suficiente sabras que en el momento me cuesta reaccionar a algo que me afecta, o algo que me deja como para dentro, por eso quizas no encontre las mejores palabras para describirte lo que sentia en la relacion. Te explicare y hare entender cosas las cuales me cuesta un monton decirte, pero creo que lo merece para entender un poco lo que paso.",
+        "Primero quiero decirte que se que me equivoque en el pasado, no minimizare mis errores ni el impacto/dolor que tuvieron sobre ti, porque se lo mucho que te dolieron y el peso que cargaste durante mucho tiempo, durante y fuera de la relacion, cosas que no pudiste superar y aunque intenté de cualquier manera que pudieras ver mi cambio se que no fue suficiente, y no por tu culpa, realmente no te hecho la culpa de nada pero se que hay cosas que cuesta mucho trabajo superar, aunque quieras el amor nunca sera suficiente hay que tener mucho esfuerzo mental por ambos lados, y evidentemente por la persona que esta superando eso, y se que cualquiera no aguantaria, y eso no significa que me amaste menos, yo se lo que me amaste, y el cariño que me tenias... Pero se que llego un momento en la relacionquizas te sentias como estar en cana conmigo, inseguridades venian aqui por alla asi que se que por eso dentro de todo fue un alivio terminar conmigo. Pero, realmente asumo mi culpa de todo Isidora, Cada error del pasado que no pude curar, como siempre te dije acepto cada culpa y cada dolor que tuviste. Pero realmente cambie, cambie por ti y por mi, mejore por conseguir tu amor y aunque fue esfimero se que cada conexion que tuvimos fue genuina y llena de amor. Quizas eramos muy inmaduros?, la vida nos puso en un momento equivocado y aunque aveces digo vida culia perra por hacernos esto, si no te hubiera conocido mi vida hubiera sido demasiado triste en esos momentos, jamas hubiera aprendido sobre el amor y lo valioso que es amar, me hiciste amar el amor y eso es algo que no cualquiera deja marca. Se que yo temabien te llene de enseñanzas, cosas de mi yo del pasado que no debiste aguantar y que terminaron por matar la relacion, se que eres una niña muy fuerte, y se mas que nadie que en el fondo te hacer la fuerte por un dolor en tu corazon, que te cuesta ser vulnerable con alguien, y quizas te cueste mas trabajo tu proxima relacion por culpa mia. Pero se que tendras la enseñanza y el recuerdo ahi ;). Nuevamente disculpa e hice este mensaje para disculparme como es debido, antes te pedia perdon rogandote por que vuelvas. Pero esta vez no te digo que vuelvas, lo hago de corazon, por el amor que un dia tuvimos y esa niña que le hice daño, que no supe entender, y ella tampoco a mi. Por nuestros \"niños\" de ese tiempo y por nuestro primer amor... Almenos tu si fuiste el mio.",
+        "Tambien quiero que sepas la otra parte de la historia, mi parte, no como un reclamo, sino que para que entiendas como me senti por dentro. Se que quzias no te interesa, o quizas no lo entiendes por el dolor y el resentimiento, o quizas ahora si lo entiendes y hablo puras weas. Pero desde que decidi jugarmela por ti, te ame absolutamente con todo lo que tenia. Cambie cosas de raiz, conoci partes de mi que ni yo sabia que tenia, hice cosas por ti que no haria por absolutamente nadie mas y puse cada gramo de mi energia en ser un lugar seguro para ti, y realmente demostrarte con hechos cuanto me importabas, cuando te valoraba y cuanto deseaba quedarme contigo.\nAunque hay cosas que no podia cambiar y eso lo sabia, me lance ciego al amor, me lance al vacio por ti. Si un dia te hace sentir mas \"tranquila\" ajksdnfjka de alguna forma, y se que no se compara el dolor de una traicion ni mucho menos evidentemente, pero habian dias que senti que mi vida no tenia sentido, sentia ganas de matarme para rehacer mi vida y hacer las cosas bien contigo, queria hacerme daño y veia todo gris, sentia que jamas iba a amar con tanta locura como a ti, y que la conexion que senti contigo jamas la iba a tener. Y creeme que aun sigo sintiendo eso, probablemente es algo que solo se siente una vez lamentablemente. Pasabas dias culpandome sin comer, llorando, pense en hacerme daño tantas veces, pero cuando menos tenia la esperanza apareciste, ahi estabas para darnos otra oportuinidad.",
+        "Pero bueno, con el paso de la relacion hay cosas que hasta el mas enamorado se daria cuenta, muchas veces me fui agotando por dentro, estaba estresado por la u, mi vida, el trabajo, saber que mis errores estaban ahi, la gente con la que estuviste, inseguridades, y en el fondo sabia que tu amor estaba critico y ya se estaba desvaneciendo, y llego un momento en los dias finales que me di cuenta, que por mas que remara con todas mis fuerzas, por mas que cambiara por ti, por mas que te diera todo nunca iba a ser suficiente para que estuvieramos en paz. Muchas veces me dolio mucho sentirme solo con esto, muchas veces senti cosas que me callaba para no discutir, muchas veces me deje de sentir entendido y pucha, mucha veces mi cansancio o mis silencios se terminaban viendo como desinteres, cuando lo unico que queria por dentro era un espacio para estar en paz contigo, despues de todo yo te veia como mi casita andante. Y no te culpo, aveces simplemente uno es egoista, y tus tenias tus razones para serlo, pero creeme que mil veces lo intente, gaste toda mi energia y el amor que tenia en ti y valio la pena cada dia, no me arrepiento de nada y es por eso que dentro de todo estoy \"tranquilo\", porque di todo de mi esta ultima vez, aprendi cosas contigo que le doy gracias a Dios por conocer a una persona tan maravillosa como tu. Se que no volveras almenos en un buen tiempo, tampoco puedo decirte que te puedo esperar porque seria descuidarme a ti. Pero creeme que te sigo pensando y estas en mi corazon, hago mi vida normalmente pero estas ahi en mi mente. Se que no te soltare en un tiempo y si tu estas con otra persona puedes hacerlo yo no me molestare, tampoco me decepsionare. Muchas veces actue desde una inseguridad e impulsos cuando me molestaba por tu pasado. Pero estaba equivocado, tu puedes hacer lo que quieras, es tu vida y haz lo que te haga sentir mas comoda. Si lo amas menos da igual, si lo amas mas da igual.",
+        "Quiero que te quedes con una certeza absoluta: Si en algun momento me viste apagado o distante, si en algun momento te sentiste sola, te sentias triste por lo nuestro, si duaste de nuestro amor, que sepas que no fue por falta de amor, simplemente la mente no me dio, aveces no tenia ni bateria para sostenerme a mi mismo, y es normal, aveces solamente queria descansar despues de la pega, cuando peleamos porq no nos entendiamos porque yo venia cansado por el trabajo tampoco te culpo ni guardo rencor por no entenderme. Despues de todo tu venias arrastrando otras cosas y es evidente que pensabas otras cosas, probablemente nos falto hablarlo mas, o no se que falto, jamas lo sabremos, nunca supimos entendernos en esas situaciones, y pucha, ahora lo veo de otra manera la verdad muchas cosas, a mi realmente tu fuiste un antes y un despues para mi, ahora entiendo que por mas que dos personas se quieran, se amen, el desgaste pesa mas que la calma, y lo mas sano fue dar un paso al costado y alejarme antes de seguir haciendonos daño. Ya que ambos tenemos cosas que sanar, y espero que sepas que el cambio depende de uno, no por ti, ni por mi, ni por alguien es por ti, por nosotors mismos. Dejar actitudes que nos hacen daño y pueden dañar al resto sin darse cuenta, apesar de cualquier cosa.",
+        "Hoy viendo todo desdes otra perspectiva, espero que hayas podido entender mi punto, y cosas que te dije mientras estabamos juntos que no te explique ahora, quiero que sepas que el cariño que te tuve y tengo ahora es real, y lo real no se va de la noche a la mañana, ni menos en unas semanas, o unos meses, seguira existiendo en mi ese cariño durante mucho tiempo y te recuerdo con mucho respeto por todo lo que vivimos y lo que nos falto por vivir. No te guardo rencor y agradezco todo lo que me enseñaste sobre lo que significa amar, hacerse cargo de errores y crecer. Pase lo que pase en tu camino siempre me alegrare de verte feliz, tranquila, sanando y siendo alegre como eras conmigo y sacabas tu niña interior, debes siempre ser asi de feliz, hazlo por ti, jamas dejes de amar y si no tienes a quien amar amate a ti misma, el amor siempre da vida. Te quiero un monton y realmente espero que puedas progresar.",
+        "Que sepas que esto no te lo estoy escribiendo feliz, osea, si estoy feliz porque se que estas mejor y estas recibiendo la paz que tanto deseabas probablemente, y por eso me he mantenido al margen. Pero me hubiera encantado poder crecer a tu lado, seguir llamandote amor y poder seguir dandote los buenos dias y las buenas noches cada dia. Cumplir las metas que teniamos, apoyarte y ser tu guardian en la vida. Reirnos toda la vida y alfin poder sanar y poder demostrarte porque te insisti tanto, porque te ame tanto, porque te preferia a ti un millon de veces en ves de seguir mi vida, seguir besando tus labios, sentir el olor dulce de tu piel, tenerte cerca, abrazarte tan fuerte que sintamos el corazon, acariciar tu pelo, darte esa paz almenos al dormir que ahi si podia conseguirla. Aveces pienso que solamente los problemas venian cuando estabamos separados, que si vivieramos juntos esto nunca hubiera pasado. En fin, agradecido de conocerte y ser parte de tu vida, creeme que eres la unica persona que le digo eso, realmente te amo y el amor no se desvanecera tan sencillamente, el cariño aun esta aunque aveces diga que estoy mejor solo. Espero este mensaje no te lo tomes a mal porque te dije cosas que pudierno hacerte daño y dar nostalgia a tu corazon pero me salieron realmente del corazon, hice esta carta con un dolor en el pecho por recordar todo lo bueno, y se que tu al recordar todo lo bueno te pasa lo mismo, aveces realmente siento que eres y soy el amor de tu vida, por la conexion, realmente siento que hay cosas que pasan una vez en la vida como la conexion genuina que tuvimos, los momentos y las risas que teniamos, el calor al corazon. Hay muchas cosas que uno aprende al equivocarse y si sientes el sentimiento que te equivocaste en algo yo aun con eso podia seguir a tu lado, te amaba tanto que no pense en el daño que nos haciamos. SIento que hay cosas tan distinas que pudimos haber hecho, no descuidarnos, amarnos, realmente contigo me sentia tan lleno cuando nos veiamos, era como estar en una dimension completamente distina alresto. Perdon por ser tan complicado de entender, pero se que sentias lo mismo, se que me amaste con tood tu corazon, que te perdiste a ti misma, al igual que yo, ambos perdimos en esta guerra del amor, perdimos mas de lo que imaginabamos... Pero ganamos experiencia, aveces me dan ganas de hablarte, decirte que hagamos las cosas otra vez pero no servira de nada, almenos ahora no, me gustaria decrite que te esperare, pero eso seria hacerme daño a mi mismo, asi que no te dire nada, almenos de lo que pienso ahora. Pero se que si te quedaste a leer esto entero, o con el simplemente hecho de meterte al calendario no se si todos los dias, se que algo pasa en tu corazon, y creeme que tambien a mi. Ay isidora, lo nuestro nunca fue facil, el amor no es facil, y aveces te sere sincero, te veo los compartidos (almenos de hace unos dias atras), y digo como puede decir tales cosas si yo me mataba por ti, luche tanto x ti hasta casi perderme, pero se que tu tamb debes quedar pa la caga o enrabiada con los mios, aveces se siente como una guerra de quien perdio mas, o quien sufrio mas y es tan no se, poprque tenemos que demostrarnos quien sufrio mas, si yo se que le daño nunca se compara, pero almenos siempre fui fiel a tu amor y cuando eramos novios oficiales nunca te falle. Creo que me estoy pasando y te estoy escribiendo mucho, y quizas te dije cosas tontas, pero es como tanto impulso y cosas que llevo guardadas, cosas que no le digo a nadie, sufrimiento y no se si leeras todo weon o si sere como esos libros fomes que uno se aburre de leer. O si te enojaste por algo que dije, o si estas como nia hi, aveces pienso que estas ni ahi por lo q compartes, o como te comportas, pero quizas piensas lo mismo. Bueno por mi parte decirte que no estoy bien y evidentemente te extraño, porque apesar de hacernos ese daño sigo pensando en los momentos bueno, ojala perduraran para siempre... Aveces te piensoo y esos momentos los veo asi como nostalgicos, como un sueño, como esos momentos son tan oniricos. SOlo puedo recordar tu voz, tu risa y tu cara. Tu suave cara, ojala poderla ver otra vez... Pero ya está, no puedo hacer mas y espero que avancemos por ti y por mi. Si la vida nos vuelve a juntar es por algo, dejemos de hacernos daño a la distancia, dejemos de luchar por quien se hizo mas daño, quien dio mas, que importa eso cuando existio el amor. Jamas me arrepentire de luchar por ti y por lo nuestro, aunque me mate a mi mismo casi intentando entenderte, y reparar cosas, cambiar actitudes, y aunque aveces no fue reciproco jamas me arrepentire y jamas creeere que di mas que tu, ambos dimos lo que pudimos en distintas versiones. Tu aguantando e intentando perdonar y yo dando todo de mi para demostarte que te puedo dar el munndo entero. Pero, ¿sabes que tenemos en comun?, ambos nos amamos tanto que nadie pudo entender nuestro amor, se que pareciamos toxicos porq terminabamos y volviamos pero ambos sabemos que no los eramos, solo queriamos estar juntos, cojimos lucha, tu luchaste por tu parte, yo luche por la mia, cuando lo unico que debiamos hacer era luchar juntos. Que sepas que el polvo de mi espiritu siempre te acompañara, cuando estes sola, cuando estes feliz, cuadno estes triste, cuando te hagan daño, cuando llores. Siempre llevaras una parte de mi Isita. Espero que te llegue este mensaje y si lo leiste entero gracias <3.",
+        "Te deso de corazon una feliz navidad. Ojala esta noche estes en paz y mis mensajes no hayan abierto una herida que este sanando. Que estes rodeada de felicidad, si te quedas en casa o si vas donde tu familia. Que el año que viene te regale toda la calma y cosas bonitas que te mereces. Cuidate y muchas gracias por todo lo vivido."
+      ] }
   ];
 
   var TYPE_LABEL = {
@@ -823,11 +1155,23 @@
   }
   function bowSVG(cls){ return '<svg class="'+cls+'" viewBox="0 0 64 44" aria-hidden="true"><use href="#bow"/></svg>'; }
   function kittySVG(cls){ return '<svg class="'+cls+'" viewBox="0 0 120 104" aria-hidden="true"><use href="#kitty"/></svg>'; }
+  function xmasKittySVG(cls){ return '<svg class="'+cls+'" viewBox="0 0 180 185" aria-hidden="true"><use href="#xmas-kitty"/></svg>'; }
   function has(arr, n){ return arr.indexOf(n) !== -1; }
 
-  function unlockDate(n){ return new Date(YEAR, 11, n, 0, 0, 0, 0); }
+  // Día 24 se desbloquea el 24 de diciembre a las 22:00 hrs hora chilena (CLST = UTC-3 -> 25 dic 01:00 UTC)
+  function unlockDate(n){
+    if(n === 24) return new Date(Date.UTC(YEAR, 11, 25, 1, 0, 0, 0));
+    return new Date(YEAR, 11, n, 0, 0, 0, 0);
+  }
   function isUnlocked(n){ return unlockAll || Date.now() >= unlockDate(n).getTime(); }
-  function isToday(n){ var d = new Date(); return d.getFullYear() === YEAR && d.getMonth() === 11 && d.getDate() === n; }
+  function isToday(n){
+    if(n === 24){
+      var c = new Date(Date.now() - 3 * 3600000);
+      return c.getUTCFullYear() === YEAR && c.getUTCMonth() === 11 && c.getUTCDate() === 24;
+    }
+    var d = new Date();
+    return d.getFullYear() === YEAR && d.getMonth() === 11 && d.getDate() === n;
+  }
   function daysLeft(n){ return Math.max(1, Math.ceil((unlockDate(n).getTime() - Date.now()) / 86400000)); }
 
   /* Fotos: prueba la ruta indicada y luego otras extensiones. Si nada carga, se oculta. */
@@ -875,15 +1219,17 @@
 
   /* Nieve / corazones cayendo (día 24) */
   var snowLayer = null;
-  function startSnow(){
+  function startSnow(nostalgic){
     stopSnow();
     snowLayer = el('div', 'snow-layer');
-    var icons = ['❄️','💗','✨','❄️','🎀'];
-    for(var i=0;i<22;i++){
+    var icons = nostalgic ? ['❄️','✨','🤍','❄️'] : ['❄️','💗','✨','❄️','🎀'];
+    var total = nostalgic ? 16 : 22;
+    for(var i=0;i<total;i++){
       var f = el('span', 'flake', icons[i % icons.length]);
       f.style.left = (Math.random() * 100) + '%';
-      f.style.fontSize = (12 + Math.random() * 14) + 'px';
-      f.style.animationDuration = (6 + Math.random() * 6) + 's';
+      f.style.fontSize = (nostalgic ? (11 + Math.random() * 11) : (12 + Math.random() * 14)) + 'px';
+      if(nostalgic) f.style.opacity = '0.6';
+      f.style.animationDuration = ((nostalgic ? 8 : 6) + Math.random() * 6) + 's';
       f.style.animationDelay = (-Math.random() * 10) + 's';
       f.style.setProperty('--drift', (Math.random() * 60 - 30) + 'px');
       snowLayer.appendChild(f);
@@ -992,6 +1338,7 @@
     var vids = sheetBody.querySelectorAll('video');
     for(var i=0;i<vids.length;i++){ try{ vids[i].pause(); }catch(e){} }
     overlay.classList.remove('show');
+    overlay.classList.remove('is-nostalgic-bg');
     stopSnow();
     closeTimer = setTimeout(function(){
       overlay.hidden = true;
@@ -1020,7 +1367,8 @@
     return head;
   }
 
-  function textBlock(content, asLetter, plain){
+  function textBlock(content, asLetter, plain, opts){
+    opts = opts || {};
     var wrap = el('div', 'block' + (asLetter ? ' letter' + (plain ? ' plain' : '') : ''));
     if(Array.isArray(content)){
       var ol = el('ol', 'love-list');
@@ -1029,7 +1377,37 @@
     } else if(content){
       wrap.appendChild(el('p', 'day-text', content));
     }
+    if(opts.ps){
+      wrap.appendChild(el('div', 'postscript', opts.ps));
+    }
+    if(opts.boldBox){
+      var bb = el('div', 'pd-box');
+      bb.appendChild(el('strong', '', opts.boldBox));
+      wrap.appendChild(bb);
+    }
     return wrap;
+  }
+
+  function playlistBlock(intro, songs){
+    var frag = document.createDocumentFragment();
+    if(intro) frag.appendChild(textBlock(intro, true, false));
+    var list = el('div', 'block playlist');
+    songs.forEach(function(s, idx){
+      var card = el('div', 'song-card');
+      var head = el('div', 'song-card-head');
+      head.appendChild(el('span', 'song-num', String(idx + 1)));
+      head.appendChild(el('p', 'song-desc', s.text));
+      card.appendChild(head);
+      var a = el('a', 'song-mini-btn');
+      a.href = s.link;
+      a.target = '_blank';
+      a.rel = 'noopener noreferrer';
+      a.innerHTML = '<svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M9 17.5V6.2c0-.5.3-.9.8-1l8-1.9c.6-.1 1.2.3 1.2 1v10.9a2.9 2.9 0 1 1-1.8-2.7V7.4L10.8 9v8.7A2.9 2.9 0 1 1 9 15z"/></svg><span>Escuchar canción</span>';
+      card.appendChild(a);
+      list.appendChild(card);
+    });
+    frag.appendChild(list);
+    return frag;
   }
 
   function makePolaroid(path, caption, rot, onFail){
@@ -1256,17 +1634,117 @@
     return frag;
   }
 
+  function renderFinalMain(d){
+    overlay.classList.remove('is-nostalgic-bg');
+    sheet.className = 'sheet is-final';
+    sheetBody.innerHTML = '';
+    sheetScroll.scrollTop = 0;
+    sheetBody.appendChild(dayHeader(d));
+
+    var letter = el('div', 'block letter');
+    letter.appendChild(el('p', 'day-text', d.part1));
+
+    if(d.wishes && d.wishes.length){
+      var wc = el('div', 'wishes-card');
+      wc.appendChild(el('p', 'wishes-title', '✨ ' + d.wishesTitle + ' ✨'));
+      var ul = el('ul', 'wishes-list');
+      d.wishes.forEach(function(w){ ul.appendChild(el('li', '', w)); });
+      wc.appendChild(ul);
+      letter.appendChild(wc);
+    }
+
+    if(d.part2){
+      letter.appendChild(el('p', 'day-text', d.part2));
+    }
+
+    if(d.thanksLine || d.teAmoLine){
+      var ts = el('div', 'teamo-showcase');
+      if(d.thanksLine) ts.appendChild(el('p', 'teamo-thanks', d.thanksLine));
+      if(d.teAmoLine) ts.appendChild(el('div', 'teamo-magic', d.teAmoLine));
+      letter.appendChild(ts);
+    }
+    sheetBody.appendChild(letter);
+
+    if(d.songNote) sheetBody.appendChild(textBlock(d.songNote, true, true));
+    if(d.link) sheetBody.appendChild(songBlock(d.link));
+    sheetBody.appendChild(el('div', 'final-deco', '🎄💗🎀💗🎄'));
+
+    if(d.specialParagraphs && d.specialParagraphs.length){
+      var hw = el('div', 'hidden-msg-wrap');
+      var hb = el('button', 'hidden-msg-btn', '💌 ' + d.hiddenBtnLabel);
+      hb.addEventListener('click', function(){ renderSpecialMessage(d); });
+      hw.appendChild(hb);
+      sheetBody.appendChild(hw);
+    }
+  }
+
+  function renderSpecialMessage(d){
+    overlay.classList.add('is-nostalgic-bg');
+    sheet.className = 'sheet is-nostalgic';
+    sheetBody.innerHTML = '';
+    sheetScroll.scrollTop = 0;
+    startSnow(true);
+
+    var head = el('div', 'day-head');
+    var badge = el('div', 'day-badge');
+    badge.innerHTML = bowSVG('') + '<span>24 dic</span>';
+    head.appendChild(badge);
+    head.appendChild(el('br'));
+    head.appendChild(el('span', 'type-pill', '🕯️ Noche de Navidad'));
+    head.appendChild(el('h2', 'day-title', d.specialTitle));
+    sheetBody.appendChild(head);
+
+    var letter = el('div', 'block letter nostalgic-letter');
+    if(d.specialLead){
+      var lead = el('p', 'suspense-lead');
+      lead.appendChild(el('strong', '', d.specialLead));
+      letter.appendChild(lead);
+    }
+    d.specialParagraphs.forEach(function(p){
+      letter.appendChild(el('p', 'day-text', p));
+    });
+
+    var kw = el('div', 'xmas-kitty-wrap');
+    kw.innerHTML = xmasKittySVG('xmas-kitty-svg');
+    letter.appendChild(kw);
+    sheetBody.appendChild(letter);
+
+    var back = el('button', 'back-xmas-btn', '← Volver a la carta de Navidad');
+    back.addEventListener('click', function(){
+      renderFinalMain(d);
+      startSnow(false);
+    });
+    sheetBody.appendChild(back);
+  }
+
   function showDay(n){
     var d = DATA[n - 1];
     if(!d) return;
-    sheet.className = 'sheet' + (d.type === 'final' ? ' is-final' : '');
+    overlay.classList.remove('is-nostalgic-bg');
+
+    if(d.type === 'final'){
+      renderFinalMain(d);
+      openOverlay();
+      startSnow(false);
+      setTimeout(function(){ burstCenter(26); }, 350);
+      return;
+    }
+
+    sheet.className = 'sheet';
     sheetBody.innerHTML = '';
     sheetBody.appendChild(dayHeader(d));
 
-    var pb;
+    var pb, sb;
     switch(d.type){
       case 'vale':
         sheetBody.appendChild(valeBlock(d));
+        if(d.extraText) sheetBody.appendChild(textBlock(d.extraText, true, false));
+        if(d.songs && d.songs.length) sheetBody.appendChild(playlistBlock(d.songsIntro, d.songs));
+        if(d.link){
+          sb = songBlock(d.link);
+          if(d.lyricQuote) sb.appendChild(el('p', 'lyric-quote', d.lyricQuote));
+          sheetBody.appendChild(sb);
+        }
         break;
       case 'cancion':
         sheetBody.appendChild(textBlock(d.content, true, true));
@@ -1289,35 +1767,53 @@
           sheetBody.appendChild(pb);
         }
         break;
-      case 'final':
-        sheetBody.appendChild(textBlock(d.content, true, false));
-        pb = photosBlock(d.photos, d.caption);
-        if(pb) sheetBody.appendChild(pb);
-        sheetBody.appendChild(el('div', 'final-deco', '🎄💗🎀💗🎄'));
-        break;
       default: // carta
-        sheetBody.appendChild(textBlock(d.content, true, false));
+        sheetBody.appendChild(textBlock(d.content, true, false, { boldBox:d.boldBox, ps:d.ps }));
         pb = photosBlock(d.photos, d.caption);
         if(pb) sheetBody.appendChild(pb);
         if(d.link) sheetBody.appendChild(songBlock(d.link));
     }
 
     openOverlay();
-    if(d.type === 'final'){
-      startSnow();
-      setTimeout(function(){ burstCenter(26); }, 350);
-    }
   }
 
   function showLocked(n){
-    var k = daysLeft(n);
+    overlay.classList.remove('is-nostalgic-bg');
     sheet.className = 'sheet';
     sheetBody.innerHTML = '';
     var box = el('div', 'center');
     box.innerHTML = kittySVG('sleepy');
-    box.appendChild(el('h2', 'locked-title', 'Aún no es fecha 🎀'));
-    box.appendChild(el('p', 'soft', 'Paciencia mi amor... este regalito se abre el ' + n + ' de diciembre. Lo bueno se hace esperar 💗'));
-    box.appendChild(el('span', 'big-count', k === 1 ? '✨ ¡Falta solo 1 día! ✨' : '✨ Faltan ' + k + ' días ✨'));
+
+    if(n === 24){
+      var startDec24CL = Date.UTC(YEAR, 11, 24, 3, 0, 0, 0); // 24 dic 00:00 hora chilena (UTC-3)
+      var nowMs = Date.now();
+      if(nowMs >= startDec24CL){
+        var msLeft = Math.max(0, unlockDate(24).getTime() - nowMs);
+        var totalMin = Math.max(1, Math.ceil(msLeft / 60000));
+        var hrs = Math.floor(totalMin / 60);
+        var mins = totalMin % 60;
+        var waitTxt;
+        if(hrs >= 1 && mins > 0) waitTxt = '✨ Faltan ' + hrs + ' h ' + mins + ' min · 22:00 hrs ✨';
+        else if(hrs >= 1) waitTxt = '✨ Faltan ' + hrs + (hrs === 1 ? ' hora' : ' horas') + ' · 22:00 hrs ✨';
+        else waitTxt = '✨ ¡Faltan solo ' + totalMin + (totalMin === 1 ? ' minuto' : ' minutos') + '! ✨';
+
+        box.appendChild(el('h2', 'locked-title', 'Aún no es la hora 🎄'));
+        box.appendChild(el('p', 'soft', 'Paciencia mi amor... este último regalito especial se abre hoy a las 22:00 hrs. Lo bueno se hace esperar 💗'));
+        box.appendChild(el('span', 'big-count', waitTxt));
+      } else {
+        var clNow = new Date(nowMs - 3 * 3600000);
+        var k24 = Math.max(1, Math.round((Date.UTC(YEAR, 11, 24) - Date.UTC(clNow.getUTCFullYear(), clNow.getUTCMonth(), clNow.getUTCDate())) / 86400000));
+        box.appendChild(el('h2', 'locked-title', 'Aún no es fecha 🎀'));
+        box.appendChild(el('p', 'soft', 'Paciencia mi amor... este último regalito se abre el 24 de diciembre a las 22:00 hrs. Lo bueno se hace esperar 💗'));
+        box.appendChild(el('span', 'big-count', k24 === 1 ? '✨ ¡Mañana a las 22:00 hrs! ✨' : '✨ Faltan ' + k24 + ' días · 22:00 hrs ✨'));
+      }
+    } else {
+      var k = daysLeft(n);
+      box.appendChild(el('h2', 'locked-title', 'Aún no es fecha 🎀'));
+      box.appendChild(el('p', 'soft', 'Paciencia mi amor... este regalito se abre el ' + n + ' de diciembre. Lo bueno se hace esperar 💗'));
+      box.appendChild(el('span', 'big-count', k === 1 ? '✨ ¡Falta solo 1 día! ✨' : '✨ Faltan ' + k + ' días ✨'));
+    }
+
     sheetBody.appendChild(box);
     openOverlay();
   }
@@ -1406,7 +1902,8 @@
      INICIO
      ========================================================= */
   renderGrid();
-  // Si la app queda abierta y cambia el día, se actualiza al volver
+  // Si la app queda abierta y cambia el día o llegan las 22:00 del día 24, se actualiza sola
+  setInterval(function(){ if(!unlockAll) renderGrid(); }, 30000);
   document.addEventListener('visibilitychange', function(){ if(!document.hidden) renderGrid(); });
   window.addEventListener('pageshow', function(){ renderGrid(); });
 })();
